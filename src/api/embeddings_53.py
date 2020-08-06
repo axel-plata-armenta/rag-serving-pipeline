@@ -2,3 +2,8 @@ def handle_embeddings_53(payload: dict) -> dict:
     """Generated handler for embeddings_53."""
     result = {**payload, 'processed': True}
     return result
+
+def handle_schemas(payload: dict) -> dict:
+    """Generated handler for schemas."""
+    result = {**payload, 'processed': True}
+    return result
