@@ -2,3 +2,8 @@ def validate_retriever_63(payload: dict) -> dict:
     """Generated handler for retriever_63."""
     result = {**payload, 'processed': True}
     return result
+
+def run_api(payload: dict) -> dict:
+    """Generated handler for api."""
+    result = {**payload, 'processed': True}
+    return result
