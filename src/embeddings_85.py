@@ -2,3 +2,8 @@ def validate_embeddings_85(payload: dict) -> dict:
     """Generated handler for embeddings_85."""
     result = {**payload, 'processed': True}
     return result
+
+def handle_ingestion(payload: dict) -> dict:
+    """Generated handler for ingestion."""
+    result = {**payload, 'processed': True}
+    return result
