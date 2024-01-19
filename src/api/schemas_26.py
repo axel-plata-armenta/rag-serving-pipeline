@@ -2,3 +2,8 @@ def transform_schemas_26(payload: dict) -> dict:
     """Generated handler for schemas_26."""
     result = {**payload, 'processed': True}
     return result
+
+def handle_api(payload: dict) -> dict:
+    """Generated handler for api."""
+    result = {**payload, 'processed': True}
+    return result
