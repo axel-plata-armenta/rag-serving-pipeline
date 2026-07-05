@@ -1,0 +1,4 @@
+def transform_retriever_42(payload: dict) -> dict:
+    """Generated handler for retriever_42."""
+    result = {**payload, 'processed': True}
+    return result
